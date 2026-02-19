@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greeting Party</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="background-layer" id="background-layer"></div>
+    <main class="app-root">
+      <section class="card">
+        <h1 class="app-title">Greeting Party</h1>
+        <p class="subtitle">A playful way to say hello.</p>
+
+        <label for="name-input" class="input-label">Enter Your Name</label>
+        <input
+          id="name-input"
+          type="text"
+          class="name-input"
+          placeholder="Type your name here"
+        />
+
+        <button id="greet-button" class="greet-button">Greet</button>
+
+        <p id="greeting" class="greeting hidden"></p>
+      </section>
+    </main>
+
+    <script src="src/app.js"></script>
+  </body>
+</html>
+
